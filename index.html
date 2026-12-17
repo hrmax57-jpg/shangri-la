@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>株式会社シャングリラ｜代表取締役 稲葉博文</title>
+<meta name="description" content="株式会社シャングリラ（代表取締役 稲葉博文）のホームページ。一棟アパート・一棟マンションの保有運営、大家さんプロデュース業、コンサルティング業。">
+<link rel="canonical" href="https://hrmax57-jpg.github.io/shangri-la/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="株式会社シャングリラ">
+<meta property="og:description" content="株式会社シャングリラ（代表取締役 稲葉博文）のホームページ。一棟アパート・一棟マンションの保有運営、大家さんプロデュース業、コンサルティング業。">
+<meta property="og:url" content="https://hrmax57-jpg.github.io/shangri-la/">
+<meta property="og:image" content="https://hrmax57-jpg.github.io/shangri-la/img/hero.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Shippori+Mincho:wght@400;500&family=Noto+Sans+JP:wght@300;400&display=swap">
+<style>
+/* 構成：ネイビーの帯 → 明るい写真 → 白い余白に中央揃えの明朝見出しと金の細罫線。配色は1つの世界に固定（明暗切替なし） */
+:root{
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --navy:#0e1b3d;
+  --navy-soft:#1c2a52;
+  --gold:#bea86c;
+  --paper:#ffffff;
+  --ivory:#f7f4ee;
+  --ink:#1b2238;
+  --ink-soft:#5b6278;
+  --line:#e4dfd2;
+  --display:"Cormorant Garamond","Times New Roman",serif;
+  --mincho:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:2;letter-spacing:.04em}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navy)}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* 帯 */
+.band{background:var(--navy);color:#fff}
+.band .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;padding-block:26px 0}
+.mark{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none}
+.mark svg{width:34px;height:34px}
+.wordmark{font-family:var(--display);font-size:clamp(22px,3.4vw,30px);letter-spacing:.42em;margin-right:-.42em;font-weight:400}
+.mark small{font-family:var(--mincho);font-size:11px;letter-spacing:.5em;margin-right:-.5em;color:#cfd3e0}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 34px;border-top:1px solid rgba(190,168,108,.45);width:100%;padding-block:14px;margin-top:6px}
+.nav a{font-family:var(--mincho);font-size:13px;letter-spacing:.28em;text-decoration:none;color:#e9ebf2;padding:4px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-bottom-color:var(--gold)}
+
+/* 冒頭の写真 */
+.hero{position:relative;background:var(--ivory)}
+.hero img{display:block;width:100%;height:clamp(300px,52vw,600px);object-fit:cover;object-position:70% 40%}
+.hero-copy{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,rgba(250,247,241,.9) 0%,rgba(250,247,241,.72) 34%,rgba(250,247,241,0) 62%)}
+.hero-copy .wrap{width:100%}
+.hero-copy h1{font-family:var(--mincho);font-weight:400;font-size:clamp(26px,4.6vw,52px);line-height:1.55;letter-spacing:.14em;margin:0;color:var(--navy);text-wrap:balance;max-width:11em}
+.hero-copy p{font-family:var(--display);font-size:clamp(13px,1.5vw,17px);letter-spacing:.3em;color:var(--navy-soft);margin:18px 0 0}
+
+/* 見出しと飾り罫 */
+section{padding-block:clamp(64px,9vw,112px)}
+.head{text-align:center;margin-bottom:clamp(36px,5vw,60px)}
+.head .en{font-family:var(--display);font-size:14px;letter-spacing:.42em;margin-right:-.42em;color:var(--gold)}
+.head h2{font-family:var(--mincho);font-weight:400;font-size:clamp(24px,3.2vw,34px);letter-spacing:.2em;margin:10px 0 0;color:var(--navy)}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+.rule::before,.rule::after{content:"";height:1px;width:min(120px,22vw);background:var(--gold)}
+.rule i{width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+.lead{max-width:38em;margin:0 auto;text-align:center;color:var(--ink-soft);text-wrap:pretty}
+
+/* 事業 */
+.tint{background:var(--ivory)}
+.biz{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.biz article{min-width:0;text-align:center}
+.biz img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.biz .en{font-family:var(--display);font-size:13px;letter-spacing:.34em;color:var(--gold);margin-top:22px;display:block}
+.biz h3{word-break:keep-all;text-wrap:balance;font-family:var(--mincho);font-weight:400;font-size:21px;letter-spacing:.18em;margin:6px 0 10px;color:var(--navy)}
+.biz p{margin:0;font-size:14.5px;color:var(--ink-soft);text-align:left;line-height:1.95}
+
+/* 会社概要 */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.about>*{min-width:0}
+.about .pic img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover}
+dl.co{margin:0;border-top:1px solid var(--gold)}
+dl.co div{display:grid;grid-template-columns:8.5em 1fr;gap:10px;padding:15px 4px;border-bottom:1px solid var(--line)}
+dl.co dt{font-family:var(--mincho);font-size:14px;letter-spacing:.2em;color:var(--navy)}
+dl.co dd{margin:0;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+dl.co dd a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+dl.co dd small{display:block;font-size:12.5px;color:var(--ink-soft)}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.08em}
+
+footer{background:var(--navy);color:#aab0c4;text-align:center;border-top:1px solid rgba(190,168,108,.45)}
+footer .wrap{padding-block:26px;font-family:var(--display);font-size:13px;letter-spacing:.24em}
+
+@media (max-width:760px){
+  .biz,.about{grid-template-columns:1fr}
+  .hero-copy{position:static;padding-block:34px 6px;background:var(--paper)}
+  .hero-copy h1{max-width:none;text-align:center}
+  .hero-copy p{text-align:center;letter-spacing:.2em}
+  .about .pic img{min-height:0;aspect-ratio:4/3}
+  dl.co div{grid-template-columns:1fr;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="株式会社シャングリラ">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#bea86c" stroke-width="1" aria-hidden="true"><path d="M13 3h14l10 10v14L27 37H13L3 27V13z"/><path d="M15.5 9h9l6.500 6.500v9L24.500 31h-9L9 24.500v-9z"/><path d="M13 3l2.500 6M27 3l-2.500 6M37 13l-6 2.500M37 27l-6-2.500M27 37l-2.500-6M13 37l2.500-6M3 27l6-2.500M3 13l6 2.500"/></svg>
+      <span class="wordmark">SHANGRI-LA</span>
+      <small>株式会社シャングリラ</small>
+    </a>
+    <nav class="nav" aria-label="ページ内の案内">
+      <a href="#business">事業内容</a>
+      <a href="#company">会社概要</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="img/hero.jpg" alt="朝の光を受ける白い石張りの建物と植栽">
+    <div class="hero-copy"><div class="wrap">
+      <h1>住まいを、<br>確かな資産に。</h1>
+      <p>OWN &amp; OPERATE<br>PRODUCE &middot; CONSULTING</p>
+    </div></div>
+  </div>
+
+  <section id="business"><div class="wrap">
+    <div class="head"><span class="en">BUSINESS</span><h2>事業内容</h2><div class="rule"><i></i></div></div>
+    <div class="biz">
+      <article>
+        <img src="img/b_rental.jpg" alt="朝の光が入る賃貸住宅の明るい室内">
+        <span class="en">OWN &amp; OPERATE</span>
+        <h3>一棟アパート・<wbr>一棟マンションの<wbr>保有運営</h3>
+        <p>自社で保有する一棟アパート・一棟マンションを、入居者の方に長く安心して住んでいただけるよう維持・運営しています。</p>
+      </article>
+      <article>
+        <img src="img/b_produce.jpg" alt="机の上の建築図面と住宅模型、鍵">
+        <span class="en">OWNER PRODUCE</span>
+        <h3>大家さんプロデュース業</h3>
+        <p>物件選びから資金計画、取得後の運営まで。これから大家になる方の最初の一棟を、実務の経験をもとに伴走します。</p>
+      </article>
+      <article>
+        <img src="img/b_consult.jpg" alt="窓辺の明るい打ち合わせテーブルと資料">
+        <span class="en">CONSULTING</span>
+        <h3>コンサルティング業</h3>
+        <p>収支の見直し、空室対策、修繕の優先順位づけなど、賃貸経営の課題を数字で整理し、打ち手をご提案します。</p>
+      </article>
+    </div>
+  </div></section>
+
+
+  <section id="company" class="tint"><div class="wrap">
+    <div class="head"><span class="en">COMPANY</span><h2>会社概要</h2><div class="rule"><i></i></div></div>
+    <div class="about">
+      <div class="pic"><img src="img/b_desk.jpg" alt="白い机に置かれた万年筆と手帳、建物の鍵"></div>
+      <dl class="co">
+        <div><dt>商号</dt><dd>株式会社シャングリラ</dd></div>
+        <div><dt>代表者</dt><dd>代表取締役　稲葉 博文</dd></div>
+        <div><dt>設立</dt><dd>2018年（平成30年）10月</dd></div>
+        <div><dt>本社</dt><dd>福島県郡山市赤木町17-16　エクリューズビル1F</dd></div>
+        <div><dt>東京営業所</dt><dd>東京都港区浜松町2-2-15　ダイヤビル2F</dd></div>
+        <div><dt>メール</dt><dd><a href="mailto:cstm2@anshinoya.jp">cstm2@anshinoya.jp</a></dd></div>
+        <div><dt>事業内容</dt><dd>一棟アパート・一棟マンションの保有運営<br>大家さんプロデュース業<br>コンサルティング業</dd></div>
+        <div><dt>法人番号</dt><dd class="num">4010401141652<small>国税庁 法人番号公表サイト掲載</small></dd></div>
+        <div><dt>インボイス</dt><dd class="num">T4010401141652<small>適格請求書発行事業者 登録番号</small></dd></div>
+      </dl>
+    </div>
+  </div></section>
+
+</main>
+
+<footer><div class="wrap">&copy; SHANGRI-LA CO., LTD.</div></footer>
+</body>
+</html>
